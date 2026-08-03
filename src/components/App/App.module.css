@@ -1,0 +1,14 @@
+.app {
+  padding: 0 16px;
+}
+
+.main {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.placeholder {
+  text-align: center;
+  color: #475569;
+  padding-top: 2rem;
+}
