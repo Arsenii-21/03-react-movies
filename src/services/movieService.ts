@@ -1,4 +1,4 @@
-import axios, { type AxiosResponse } from 'axios';
+import axios from 'axios';
 import type { Movie } from '../types/movie';
 
 interface MovieSearchResponse {
@@ -12,7 +12,7 @@ export const fetchMovies = async (query: string): Promise<Movie[]> => {
     throw new Error('Missing TMDB token');
   }
 
-  const response: AxiosResponse<MovieSearchResponse> = await axios.get(
+  const response = await axios.get<MovieSearchResponse>(
     'https://api.themoviedb.org/3/search/movie',
     {
       params: {
